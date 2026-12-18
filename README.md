@@ -9,6 +9,6 @@ dispatchet-tc (8081) -> orquestation (8082) -> ecs-service (8083), response back
    -> {"authCode":"2004"}
 
 ## IntelliJ IDEA
-- Abrir la carpeta raíz (`example_camel`) o su `pom.xml` → *Open as Project*. Requiere JDK 17.
+- Abrir la carpeta raíz (`example_camel`) o su `pom.xml` → *Open as Project*. Requiere JDK 21.
 - Si no aparecen los módulos: clic derecho en `pom.xml` raíz → *Add as Maven Project* (o pestaña Maven → *Reload All Maven Projects*).
 - Build por consola sin Maven instalado: `./mvnw verify` (Windows: `mvnw.cmd verify`).
