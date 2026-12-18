@@ -1,0 +1,9 @@
+services:
+  artemis:
+    image: apache/activemq-artemis:latest-alpine
+    ports:
+      - "61616:61616"   # core protocol
+      - "8161:8161"     # web console (artemis/artemis)
+    environment:
+      ARTEMIS_USER: artemis
+      ARTEMIS_PASSWORD: artemis
