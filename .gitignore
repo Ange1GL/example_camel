@@ -3,3 +3,26 @@ target/
 *.iml
 *.class
 *.log
+
+### STS / Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### VS Code ###
+.vscode/
+
+### Maven wrapper ###
+.mvn/wrapper/maven-wrapper.jar
+
+### Secrets ###
+.env
+*.pem
+*.key
+*.p12
+*.jks
+HELP.md

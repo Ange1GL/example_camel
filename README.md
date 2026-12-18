@@ -7,3 +7,8 @@ dispatchet-tc (8081) -> orquestation (8082) -> ecs-service (8083), response back
 3. Test:
    curl -X POST localhost:8081/dispatchet/transfer -H "Content-Type: application/json" -d '{"amount":100.5,"cardNumber":"4111111111111111","cardNumberDestination":"5500000000000004"}'
    -> {"authCode":"2004"}
+
+## IntelliJ IDEA
+- Abrir la carpeta raíz (`example_camel`) o su `pom.xml` → *Open as Project*. Requiere JDK 17.
+- Si no aparecen los módulos: clic derecho en `pom.xml` raíz → *Add as Maven Project* (o pestaña Maven → *Reload All Maven Projects*).
+- Build por consola sin Maven instalado: `./mvnw verify` (Windows: `mvnw.cmd verify`).
