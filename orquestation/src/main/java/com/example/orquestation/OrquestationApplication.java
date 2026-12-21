@@ -1,11 +1,11 @@
-package com.example.ecsservice;
+package com.example.orquestation;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class Application {
+public class OrquestationApplication {
     public static void main(String[] args) {
-        SpringApplication.run(Application.class, args);
+        SpringApplication.run(OrquestationApplication.class, args);
     }
 }

@@ -18,7 +18,7 @@ public class OrquestationRoutes extends RouteBuilder {
             .removeHeaders("CamelHttp*")
             .setHeader(Exchange.HTTP_METHOD, constant("POST"))
             .setHeader(Exchange.CONTENT_TYPE, constant("application/json"))
-            .to("http://localhost:8083/ecs/authorize?bridgeEndpoint=true")
+            .to("http://{{gateway.ecs.host}}/ecs/authorize?bridgeEndpoint=true")
             .convertBodyTo(String.class)
             .log("Orquestation -> ${body}");
     }
